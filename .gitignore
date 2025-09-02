@@ -1,0 +1,15 @@
+# Ignore video files
+*.mp4
+
+# Ignore weight files (YOLO, ML models)
+*.weights
+
+# Ignore Python environment/config files
+*.cfg
+
+# Ignore compiled Python files
+__pycache__/
+*.py[cod]
+
+# Ignore folders or shared outputs
+share/
